@@ -648,3 +648,30 @@ If this project is distributed publicly, add an appropriate open-source license 
 ```
 
 **Built with Python + FastAPI + TensorFlow + Machine Learning + Computer Vision + RAG + Generative AI + MongoDB.**
+
+
+# Application Screenshots
+
+## Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+## Disease Dashboard
+![Disease Dashboard](docs/screenshots/disease-collection.png)
+
+## Disease Prediction
+![Disease Prediction](docs/screenshots/disease-prediction.png)
+
+## Medical Image Analysis
+![Image Analysis](docs/screenshots/image-analysis.jpeg)
+
+## Medical RAG Chatbot
+![Medical RAG](docs/screenshots/medical-rag.png)
+
+## User Profile
+![User Profile](docs/screenshots/profile.jpeg)
+
+## Mongodb
+![Mongodb](docs/screenshots/mongodb.png)
+
+## FastAPI Documentation
+![FastAPI](docs/screenshots/fastapi-docs.png)

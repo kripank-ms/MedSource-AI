@@ -1,20 +1,24 @@
-# 🏥 MedSource AI
+# MedSource AI
 
-> **AI-powered medical assistance, disease prediction, medical image analysis, and RAG platform**
+**An Integrated Medical AI Application Combining Machine Learning, Deep Learning, Computer Vision and Retrieval-Augmented Generation.**
 
-MedSource AI is a full-stack medical AI application built with **Python, FastAPI, Machine Learning, Deep Learning, Computer Vision, Generative AI, and Retrieval-Augmented Generation (RAG)**.
+MedSource AI is a full-stack AI application designed to explore multiple healthcare-related AI capabilities in a single platform.
 
-The platform brings multiple AI capabilities together into a single web application, including:
+The application combines three major components:
 
-- 🩺 Disease-risk prediction
-- 🩻 Medical image analysis
-- 🧠 Deep-learning-based medical image classification
-- 💬 Medical AI chatbot using RAG
-- 🔎 Medical document retrieval
-- 👤 User authentication and account management
-- 🗄️ MongoDB-based user information storage
+1. **Disease Risk Prediction:** Machine learning models for health-related prediction tasks.
+2. **Medical Image Classification:** Deep learning models for classifying supported medical image categories.
+3. **Medical RAG Assistant:** A retrieval-augmented generation system that retrieves relevant medical information from reference documents and uses an LLM to generate context-based responses.
 
-> **Medical Disclaimer:** MedSource AI is an educational and research project. Predictions and AI-generated information are not a substitute for professional medical advice, diagnosis, or treatment.
+### Key Technologies
+
+Python | FastAPI | Scikit-learn | TensorFlow | OpenCV | ChromaDB | Sentence Transformers | Ollama | Qwen3 | MongoDB
+
+### Project Purpose
+
+The primary goal is to integrate different AI techniques into a single application and gain practical experience in model development, backend integration, document retrieval, and full-stack AI engineering.
+
+**Disclaimer:** This is an educational and research project, not a clinically validated medical diagnostic system.
 
 ---
 
@@ -38,6 +42,32 @@ The platform brings multiple AI capabilities together into a single web applicat
 | 📦 Large model storage | Git LFS |
 
 ---
+
+# Application Screenshots
+
+## Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+## Disease Dashboard
+![Disease Dashboard](docs/screenshots/disease-collection.png)
+
+## Disease Prediction
+![Disease Prediction](docs/screenshots/disease-prediction.png)
+
+## Medical Image Analysis
+![Image Analysis](docs/screenshots/image-analysis.jpeg)
+
+## Medical RAG Chatbot
+![Medical RAG](docs/screenshots/medical-rag.png)
+
+## User Profile
+![User Profile](docs/screenshots/profile.jpeg)
+
+## Mongodb
+![Mongodb](docs/screenshots/mongodb.png)
+
+## FastAPI Documentation
+![FastAPI](docs/screenshots/fastapi-docs.png)
 
 # 🧠 System Architecture
 
@@ -648,30 +678,3 @@ If this project is distributed publicly, add an appropriate open-source license 
 ```
 
 **Built with Python + FastAPI + TensorFlow + Machine Learning + Computer Vision + RAG + Generative AI + MongoDB.**
-
-
-# Application Screenshots
-
-## Dashboard
-![Dashboard](docs/screenshots/dashboard.png)
-
-## Disease Dashboard
-![Disease Dashboard](docs/screenshots/disease-collection.png)
-
-## Disease Prediction
-![Disease Prediction](docs/screenshots/disease-prediction.png)
-
-## Medical Image Analysis
-![Image Analysis](docs/screenshots/image-analysis.jpeg)
-
-## Medical RAG Chatbot
-![Medical RAG](docs/screenshots/medical-rag.png)
-
-## User Profile
-![User Profile](docs/screenshots/profile.jpeg)
-
-## Mongodb
-![Mongodb](docs/screenshots/mongodb.png)
-
-## FastAPI Documentation
-![FastAPI](docs/screenshots/fastapi-docs.png)
